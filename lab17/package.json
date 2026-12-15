@@ -1,0 +1,19 @@
+﻿{
+  "name": "my-cli",
+  "version": "1.0.0",
+  "description": "CLI-приложение для лабораторной работы №17 (Группа 477)",
+  "main": "bin/my-cli.js",
+  "bin": {
+    "my-cli": "./bin/my-cli.js"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "cli-progress": "^3.12.0",
+    "commander": "^12.1.0",
+    "inquirer": "^8.2.6",
+    "ora": "^5.4.1"
+  }
+}
