@@ -1,0 +1,9 @@
+version: '3.8'
+services:
+  api:
+    build: ..
+    ports: ['3000:3000']
+    environment: [DB_NAME=bbmo_01_23, JWT_SECRET=super_secret_key_477]
+  mongo:
+    image: mongo:7.0
+    ports: ['27017:27017']
